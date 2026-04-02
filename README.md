@@ -26,6 +26,7 @@ uv sync --extra gpu          # or --extra cpu for CPU-only
 **2. Add the workbench** to the same environment:
 
 ```bash
+source .ven/bin/activate    # activate STAMP environment
 uv pip install git+https://github.com/KatherLab/STAMP-Workbench
 ```
 
